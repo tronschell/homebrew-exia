@@ -1,6 +1,6 @@
 cask "exia" do
-  version "1.8.2.1"
-  sha256 "83df14d2a7fb55e05e9080a9e64bfdddb76becdae8ac2b1bb444ec5fc3040eb9"
+  version "1.8.2.2"
+  sha256 "693f2340f50b35d6fe361b050268fa4294fd2cc57d268b6dd8c0529a4a8b9ff4"
 
   url "https://dl.projectexia.com/mac/Exia-#{version}.dmg"
   name "Exia"
